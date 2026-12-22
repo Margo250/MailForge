@@ -1,0 +1,7 @@
+PyQt6
+PyQt6-WebEngine
+chromadb
+ollama
+beautifulsoup4
+imap-tools
+qrcode[pil]
